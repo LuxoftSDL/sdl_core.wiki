@@ -2,11 +2,15 @@
 The Frequently Asked Questions page is always a Work In Progress.
 
 ## General Questions
+  * I have built SDL Core and have a mobile application, why won't it connect?
   * Where is best place to find information about the messaging between SDL and a mobile phone?
   * Is there an SDL application I can use to test my SDL core implementation?
   * What's the best way to ask questions about SDL?
   * How can I get involved as a contributor in SDL?
   * My company is looking to adopt SDL into our vehicles, how can we get involved with other OEMs?
+  * How does backward compatibility work with SDL?
+  * Does SDL do over the air updates?
+  * How is SDL Versioned?
 
 ## Templates
   * What's the difference between media and non-media templates?
