@@ -29,14 +29,14 @@ SDL's HMI API defines an RPC called OnReceivedPolicyUpdate which is called by th
 ### Triggering and testing a remote policy table update
 The following section will walk you through how to trigger a policy table update on SDL core, and have an SDL Connected app retrieve a policy table from the [SDL Server](https://github.com/smartdevicelink/sdl_server) running on your local machine.
 
-#### Getting SDL Server up and running
+##### Getting SDL Server up and running
 
 ##### Determine the IP Address of your SDL Server
 
 ##### View the sample policy table that will be passed from the server to SDL (in a browser)
 
-#### Policy Table Encryption (todo: do we have info on this?)
+##### Install an app to support the Policy Table Update
 
-#### Install an app to support the Policy Table Update
+##### Trigger the update from SDL
 
-#### Trigger the update from SDL
+### Policy Table Encryption 
