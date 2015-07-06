@@ -27,11 +27,24 @@ If you already have the project cloned, fetch from origin and check out the loca
 SDL's HMI API defines an RPC called OnReceivedPolicyUpdate which is called by the HMI to inform SDL of a new policy table that should be used. In the hotfix/local_pt_update, a button has been added to the HTML5 API called Policy Update. Pressing this button will tell SDL to use the file located at `src/components/HMI/IVSU/POLICY_UPDATE_TEST` to update the policy table database located at `src/appMain/storage/policy.sqlite`.
 
 ##### Getting SDL Server up and running
-- [SDL Server Repository](https://github.com/smartdevicelink/sdl_server) for setup instructions.
+- Clone the correct branch of SDL Server
+```
+git clone https://github.com/smartdevicelink/sdl_server.git
+git checkout -b rc_static_policy origin/rc_static_policy
+```
+
+- Refer to the [SDL Server Repository](https://github.com/smartdevicelink/sdl_server) for setup instructions.
 
 ##### Determine the IP Address of your SDL Server
 
-- Set the 0x07 endpoint in the [preloaded policy table](https://github.com/smartdevicelink/sdl_core/blob/release/4.0.0/src/appMain/sdl_preloaded_pt.json#L17) to match the IP Address of your machine that's running SDL Server
+- Set the 0x07 endpoint in the [preloaded policy table](https://github.com/smartdevicelink/sdl_core/blob/release/4.0.0/src/appMain/sdl_preloaded_pt.json#L17) to match the IP Address of your machine that's running SDL Server.
+
+- When using this implementation of SDL Server, the 0x07 endpoint  URL in the [preloaded policy table](https://github.com/smartdevicelink/sdl_core/blob/develop/src/appMain/sdl_preloaded_pt.json#L16) needs to include the server port (default at 3000) and the route /policies.json
+```
+"0x07": {
+     "default": ["http://Your.IP.Address.Here:3000/policies.json"]
+}
+```
 
 ##### View the sample policy table that will be passed from the server to SDL
 
