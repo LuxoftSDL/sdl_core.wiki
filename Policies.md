@@ -39,7 +39,7 @@ git checkout -b rc_static_policy origin/rc_static_policy
 
 - The 0x07 endpoint URL in the [preloaded policy table](https://github.com/smartdevicelink/sdl_core/blob/release/4.0.0/src/appMain/sdl_preloaded_pt.json#L17) is used by core to request a policy table update from SDL Server.  
 
-- When using this branch of SDL Server, the 0x07 endpoint  URL in the [preloaded policy table](https://github.com/smartdevicelink/sdl_core/blob/develop/src/appMain/sdl_preloaded_pt.json#L16) needs to include the IP Address of the machine running SDL Server, the server port (3000), and the route "/policies.json".
+- When using this branch of SDL Server, the 0x07 endpoint  URL needs to include the IP Address of the machine running SDL Server, the server port (3000), and the route "/policies.json".
 
 Example URL
 ```
