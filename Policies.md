@@ -49,7 +49,7 @@ SDL's HMI API defines an RPC called OnReceivedPolicyUpdate which is called by th
 
 ### Policy Table Encryption
 
-- The Ford specific version for a "SystemRequest" requires the transmitted policy table data to be encrypted. Under this specification, it is the HMI's responsibility to decrypt the incoming policy table after the "SystemRequest" is received by core. After decrypting the incoming data, the HMI sends an OnReceivedPolicyTable notification to Core with the path of the decrypted policy file as a parameter. Core sends this file to the policy manager where the policy database is then updated.
+The Ford specific version for a "SystemRequest" requires the transmitted policy table data to be encrypted. Under this specification, it is the HMI's responsibility to decrypt the incoming policy table after the "SystemRequest" is received by core. After decrypting the incoming data, the HMI sends an OnReceivedPolicyTable notification to Core with the path of the decrypted policy file as a parameter. Core sends this file to the policy manager where the policy database is then updated.
 
-- Due to JavaScript limitations, it is not possible for the browser to write the decrypted policy table to a file. When using the Web HMI with SDL Core, the HMI has been hardcoded to send the file path "sdl_hmi/IVSU/POLICY_UPDATE_TEST" as the parameter for OnReceivedPolicyTable 
+Due to JavaScript limitations, it is not possible for the browser to write the decrypted policy table to a file. When using the Web HMI with SDL Core, the HMI has been hardcoded to send the file path "sdl_hmi/IVSU/POLICY_UPDATE_TEST" as the parameter for OnReceivedPolicyTable 
  
