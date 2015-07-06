@@ -26,17 +26,30 @@ If you already have the project cloned, fetch from origin and check out the loca
 #### Forcing a policy table update
 SDL's HMI API defines an RPC called OnReceivedPolicyUpdate which is called by the HMI to inform SDL of a new policy table that should be used. In the hotfix/local_pt_update, a button has been added to the HTML5 API called Policy Update. Pressing this button will tell SDL to use the file located at `src/components/HMI/IVSU/POLICY_UPDATE_TEST` to update the policy table database located at `src/appMain/storage/policy.sqlite`.
 
-### Triggering and testing a remote policy table update
-The following section will walk you through how to trigger a policy table update on SDL core, and have an SDL Connected app retrieve a policy table from the [SDL Server](https://github.com/smartdevicelink/sdl_server) running on your local machine.
-
 ##### Getting SDL Server up and running
+- [SDL Server Repository](https://github.com/smartdevicelink/sdl_server) for setup instructions.
 
 ##### Determine the IP Address of your SDL Server
 
-##### View the sample policy table that will be passed from the server to SDL (in a browser)
+- Set 0x7 endpoint in preloaded policy table to match the IP Address of your machine that's running SDL Server. ["http://Your.IP.Address.Here:3000/policies.json"]
+
+##### View the sample policy table that will be passed from the server to SDL
+
+- Custom policy table located at server/data/staticPolicy.js in SDL Server Repository.
 
 ##### Install an app to support the Policy Table Update
 
 ##### Trigger the update from SDL
 
-### Policy Table Encryption 
+- Start SDL Core
+- Connect proxy app to IP of machine running SDL Core
+- Click the "System Request" button on browser HMI
+- Select "PROPRIETARY" from dropdown menu
+- Click "Send OnSystemRequest" button
+
+### Policy Table Encryption
+
+- The Ford specific version for a "SystemRequest" requires the transmitted policy table data to be encrypted. Under this specification, it is the HMI's responsibility to decrypt the incoming policy table after the "SystemRequest" is received by core. After decrypting the incoming data, the HMI sends an OnReceivedPolicyTable notification to Core with the path of the decrypted policy file as a parameter. Core sends this file to the policy manager where the policy database is then updated.
+
+- Due to JavaScript limitations, it is not possible for the browser to write the decrypted policy table to a file. When using the Web HMI with SDL Core, the HMI has been hardcoded to send the file path "sdl_hmi/IVSU/POLICY_UPDATE_TEST" as the parameter for OnReceivedPolicyTable 
+ 
