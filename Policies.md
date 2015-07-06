@@ -37,14 +37,18 @@ git checkout -b rc_static_policy origin/rc_static_policy
 
 ##### Determine the IP Address of your SDL Server
 
-- Set the 0x07 endpoint in the [preloaded policy table](https://github.com/smartdevicelink/sdl_core/blob/release/4.0.0/src/appMain/sdl_preloaded_pt.json#L17) to match the IP Address of your machine that's running SDL Server.
+- The 0x07 endpoint URL in the [preloaded policy table](https://github.com/smartdevicelink/sdl_core/blob/release/4.0.0/src/appMain/sdl_preloaded_pt.json#L17) is used by core to request a policy table update from SDL Server.  
 
-- When using this implementation of SDL Server, the 0x07 endpoint  URL in the [preloaded policy table](https://github.com/smartdevicelink/sdl_core/blob/develop/src/appMain/sdl_preloaded_pt.json#L16) needs to include the server port (default at 3000) and the route /policies.json
+- When using this branch of SDL Server, the 0x07 endpoint  URL in the [preloaded policy table](https://github.com/smartdevicelink/sdl_core/blob/develop/src/appMain/sdl_preloaded_pt.json#L16) needs to include the IP Address of the machine running SDL Server, the server port (3000), and the route "/policies.json".
+
+Example URL
 ```
 "0x07": {
      "default": ["http://Your.IP.Address.Here:3000/policies.json"]
 }
 ```
+
+Performing an HTTP Get request to this url will return a sample policy table as a JSON object in the response body.
 
 ##### View the sample policy table that will be passed from the server to SDL
 
@@ -56,10 +60,10 @@ git checkout -b rc_static_policy origin/rc_static_policy
 ##### Trigger the update from SDL
 
 - Start SDL Core
-- Connect proxy app to IP of machine running SDL Core
+- Connect a mobile proxy app to IP of machine running SDL Core
 - Click the "System Request" button on browser HMI
 - Select "PROPRIETARY" from dropdown menu
-- Click "Send OnSystemRequest" button
+- Click the "Send OnSystemRequest" button
 
 ### Policy Table Encryption
 
