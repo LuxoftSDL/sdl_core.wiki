@@ -10,7 +10,7 @@ sudo ./qt-linux-opensource-5.1.0-x86_64-offline.run
 
 At this point follow the on screen instructions to install all of the QT 5.1.0 components.
 
-After install is complete, in the command line run
+After the installation is complete update the database used by `locate` so that CMake can immediately find QT.
 ```
 sudo updatedb
 ```
