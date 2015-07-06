@@ -31,13 +31,14 @@ SDL's HMI API defines an RPC called OnReceivedPolicyUpdate which is called by th
 
 ##### Determine the IP Address of your SDL Server
 
-- Set 0x7 endpoint in preloaded policy table to match the IP Address of your machine that's running SDL Server. ["http://Your.IP.Address.Here:3000/policies.json"]
+- Set the 0x07 endpoint in the [preloaded policy table](https://github.com/smartdevicelink/sdl_core/blob/release/4.0.0/src/appMain/sdl_preloaded_pt.json#L17) to match the IP Address of your machine that's running SDL Server
 
 ##### View the sample policy table that will be passed from the server to SDL
 
-- Custom policy table located at server/data/staticPolicy.js in SDL Server Repository.
+- The custom policy table is located at [server/data/staticPolicy.js](https://github.com/smartdevicelink/sdl_server/blob/rc_static_policy/server/data/staticPolicy.js).
 
 ##### Install an app to support the Policy Table Update
+// TODO: Add instructions or link to downloading an application to Android or iOS that supports Policy Table Updates (ie any app whose proxy supports OnSystemRequest and SystemRequest)
 
 ##### Trigger the update from SDL
 
