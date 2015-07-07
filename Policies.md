@@ -24,7 +24,7 @@ git checkout -b hotfix/local_pt_update origin/hotfix/local_pt_update
 If you already have the project cloned, fetch from origin and check out the local_pt_update branch. After checking out the branch, build and run as usual.
 
 #### Forcing a policy table update
-SDL's HMI API defines an RPC called OnReceivedPolicyUpdate which is called by the HMI to inform SDL of a new policy table that should be used. In the [hotfix/local_pt_update](https://github.com/smartdevicelink/sdl_core/tree/hotfix/local_pt_update), a button has been added to the HTML5 API called Policy Update. Pressing this button will tell SDL to use the file located at `src/components/HMI/IVSU/POLICY_UPDATE_TEST` to update the policy table database located at `src/appMain/storage/policy.sqlite`.
+SDL's HMI API defines an RPC called OnReceivedPolicyUpdate which is called by the HMI to inform SDL of a new policy table that should be used. In the [hotfix/local_pt_update](https://github.com/smartdevicelink/sdl_core/tree/hotfix/local_pt_update) branch, a button has been added to the HTML5 API called Policy Update. Pressing this button will tell SDL to use the file located at `src/components/HMI/IVSU/POLICY_UPDATE_TEST` to update the policy table database located at `src/appMain/storage/policy.sqlite`.
 
 ##### Getting SDL Server up and running
 - Clone the correct branch of SDL Server
