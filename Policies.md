@@ -42,6 +42,7 @@ git checkout -b rc_static_policy origin/rc_static_policy
      "default": ["http://Your.IP.Address.Here:3000/policies.json"]
 }
 ```
+If you have already started SDL Core before changing the endpoint, please be sure to delete policy.sqlite from src/appMain/storage so the database will update the endpoint the next time core is started.
 
 ##### View the sample policy table that will be passed from the server to SDL
 
