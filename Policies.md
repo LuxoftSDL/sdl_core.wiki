@@ -61,14 +61,22 @@ In this process, when an OnReceivedPolicyUpdate is sent to the HMI with the new 
 
 #### 2) Enable core to decode policy table update.
 
-Alternatively, if you would like to see the actual policy table data sent from sdl server update core's policy data base without involving the hmi at all, remake core with this cmake flag.
+Alternatively, if you would like to see the actual policy table data sent from sdl server update core's policy data base without using the static policy file or relying on the HMI to decode the data, make these changes.
 
+Remake sdl core with this flag turned on.
 ```
 cmake -DENABLE_HMI_PTU_DECRYPTION=OFF ../sdl_core
 make
 make install
 ```
-
+Change HMI [OnReceivedPolicyUpdate message param at line 803](https://github.com/smartdevicelink/sdl_hmi/blob/release/4.0.0/ffw/BasicCommunicationRPC.js#L803)
+```
+"policyfile": document.location.pathname.replace("index.html", "IVSU/POLICY_UPDATE_TEST")
+```
+to
+```
+"policyfile": policyfile
+```
 
 
 ### Trigger the update from SDL
