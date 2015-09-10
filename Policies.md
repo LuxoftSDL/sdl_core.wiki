@@ -72,7 +72,7 @@ make install
 
 
 ### Trigger the update from SDL
-
+- Start SDL Server
 - Start SDL Core
 - Start HMI
 This HMI needs to be started manually. After starting SDL:
