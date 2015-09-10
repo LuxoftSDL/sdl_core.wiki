@@ -13,10 +13,10 @@ To quickly update the policy table stored by SDL for debugging purposes there ar
 
 ### Checkout Correct Branches
 
-- [SDL](https://github.com/smartdevicelink/sdl_core/tree/hotfix/issue%23166) [todo: remove this section when the hotfix is merged into release]
+- [SDL](https://github.com/smartdevicelink/sdl_core/tree/release/4.0.0)
 ```
 git clone https://github.com/smartdevicelink/sdl_core.git
-git checkout -b hotfix/issue#166 origin/hotfix/issue#166
+git checkout -b release/4.0.0 origin/release/4.0.0
 ```
 - [Web HMI](https://github.com/smartdevicelink/sdl_hmi/tree/hotfix/policy_table_update)
 ```
@@ -50,6 +50,26 @@ If you have already started SDL Core before changing the endpoint, please be sur
 
 ##### Install an app to support the Policy Table Update
 // TODO: Add instructions or link to downloading an application to Android or iOS that supports Policy Table Updates (ie any app whose proxy supports OnSystemRequest and SystemRequest)
+
+### Policy table decoding
+
+Since the main HMI used during SDL development is web based, we are not able to read, write, and modify files on the client side. This is an issue because the Ford specific process for updating a policy file requires the HMI to decode/decrypt the incoming policy file, before returning the file back to core. To overcome this boundary for testing purposes, there are two possible ways to test policy table updates.
+
+#### 1) HMI returns a static policy table update to core.
+
+In this process, when an OnReceivedPolicyUpdate is sent to the HMI with the new policy data, the HMI will return the file located in the HMI directory [/IVSU/POLICY_UPDATE_TEST](https://github.com/smartdevicelink/sdl_hmi/blob/hotfix/policy_table_update/IVSU/POLICY_UPDATE_TEST). This file is a static policy table update that will sent back to core in the final step of the policy update. Assume that this file is what the update from sdl server would have been decoded to.
+
+#### 2) Enable core to decode policy table update.
+
+Alternatively, if you would like to see the actual policy table data sent from sdl server update core's policy data base without involving the hmi at all, remake core with this cmake flag.
+
+```
+cmake -DENABLE_HMI_PTU_DECRYPTION=OFF ../sdl_core
+make
+make install
+```
+
+
 
 ### Trigger the update from SDL
 
