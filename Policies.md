@@ -69,7 +69,7 @@ cmake -DENABLE_HMI_PTU_DECRYPTION=OFF ../sdl_core
 make
 make install
 ```
-Change HMI [OnReceivedPolicyUpdate message param at line 803](https://github.com/smartdevicelink/sdl_hmi/blob/release/4.0.0/ffw/BasicCommunicationRPC.js#L803)
+Change HMI [OnReceivedPolicyUpdate message param at line 805](https://github.com/smartdevicelink/sdl_hmi/blob/hotfix/policy_table_update/ffw/BasicCommunicationRPC.js#L805)
 ```
 "policyfile": document.location.pathname.replace("index.html", "IVSU/POLICY_UPDATE_TEST")
 ```
