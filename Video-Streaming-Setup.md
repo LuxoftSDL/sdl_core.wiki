@@ -27,7 +27,7 @@ git clone https://github.com/smartdevicelink/sdl_core.git
 CD into sdl_core/ and checkout the branch, [release/4.0.0](https://github.com/smartdevicelink/sdl_core/tree/release/4.0.0)
 
 ```
-git checkout release/4.0.0 origin/release/4.0.0
+git checkout -b release/4.0.0 origin/release/4.0.0
 ```
 ##Clone the SDL HMI Repository
 
@@ -40,7 +40,7 @@ git clone https://github.com/smartdevicelink/sdl_hmi.git
 CD into sdl_hmi/ and checkout the [Release Branch](https://github.com/smartdevicelink/sdl_hmi/tree/release/4.0.0)
 
 ```
-git checkout release/4.0.0 origin/release/4.0.0
+git checkout -b release/4.0.0 origin/release/4.0.0
 ```
 ##Setup the Build Environment
 
