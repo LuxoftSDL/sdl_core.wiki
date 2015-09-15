@@ -91,7 +91,10 @@ or
 ```
 gst-launch-1.0 filesrc location=/path/to/file ! decodebin ! videoconvert ! ximagesink sync=false
 ```
-
+- Audio Stream Pipe (Raw PCM)
+```
+gst-launch-0.10 filesrc location="audio_stream_pipe" ! audio/x-raw-int, rate=8000, channels=1, endianness=4321, width=16, depth=16, signed=true ! pulsesink
+```
 ###Make configuration changes to smartDeviceLink.ini
 In the build folder directory, open src/appMain/smartDeviceLink.ini in a text editor and the make the following change
 
