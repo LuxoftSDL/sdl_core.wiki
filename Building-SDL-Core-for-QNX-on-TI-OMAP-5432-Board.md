@@ -32,7 +32,7 @@ If you are using QNX 6.5, you must make sure the environment variables, $QNX_HOS
 %git checkout -b port/qnx origin/port/qnx
 %./setup_sdl.sh
 ```
-setup_sdl.sh will setup the build environment in your home directory (~/build_sdl/) and start compiling the source code for you.
+setup_sdl.sh will setup the build environment in your home directory (~/build_sdl/) and start compiling the source code.
 
 #### Importing into Momentics
 
