@@ -91,6 +91,12 @@ or
 ```
 gst-launch-1.0 filesrc location=/path/to/file ! decodebin ! videoconvert ! ximagesink sync=false
 ```
+
+If you're using tcp, you can connect the stream directly with your phones ip address using
+```
+gst-launch-1.0 tcpclientsrc host=<Device IP Address> port=3000 ! decodebin ! videoconvert ! ximagesink sync=false
+```
+
 - Audio Stream Pipe (Raw PCM)
 ```
 gst-launch-0.10 filesrc location="audio_stream_pipe" ! audio/x-raw-int, rate=8000, channels=1, endianness=4321, width=16, depth=16, signed=true ! pulsesink
