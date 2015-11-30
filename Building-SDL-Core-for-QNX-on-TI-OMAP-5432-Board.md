@@ -14,7 +14,7 @@
 
 If you are using the QNX 6.6 sdk, navigate to your QNX installation directory and run:
 ```
-./qnx660-env.sh
+source qnx660-env.sh
 ```
 If you are using QNX 6.5, you must make sure the environment variables, $QNX_HOST and $QNX_TARGET, are properly pointed to your QNX host and target install directories. To check these variables:
 ```
@@ -32,7 +32,9 @@ If you are using QNX 6.5, you must make sure the environment variables, $QNX_HOS
 %git checkout -b port/qnx origin/port/qnx
 %./setup_sdl.sh
 ```
-setup_sdl.sh will setup the build environment in your home directory (~/build_sdl/) and start compiling the source code.
+setup_sdl.sh will setup the build environment in your home directory (~/build_sdl/) and start compiling the source code. 
+
+Note: setup_sdl.sh exports the OS_TYPE as QNX and the ARCH_TYPE as arm. If you are using another arch type, such as x86, you must edit the script accordingly.
 
 #### Importing into Momentics
 
