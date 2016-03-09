@@ -8,7 +8,7 @@ To quickly find the documentation you are looking for please select one of these
 ___
 <a name="OEM"></a>
 ## Embedding SmartDeviceLink on your hardware
-To get started with the implementation of SmartDeviceLink these repositories are vital:
+Integrating SmartDeviceLink in the vehicle is necessary for an Automaker to take advantage of the App Ecosystem provided by SmartDeviceLink. To get started with the implementation of SmartDeviceLink as an automaker these repositories are vital:
 
 [sdl_core](https://github.com/smartdevicelink/sdl_core)
 SDL core is the main process of SmartDeviceLink. It handles the mobile side and manages the connection of SDL enabled Apps. It's also responsible for connecting to the HMI aspect and the SDL Manager, which has to be written for adapted for every integration to handle the connection to the local software environment (Different UI Layer, different OS, etc)
@@ -37,7 +37,7 @@ This is an iOS app. Use this app to connect to SDL core and validate your implem
 
 ___
 <a name="AppDev"></a>
-## Adding SmartDeviceLink to you App
+## Adding SmartDeviceLink to your App
 
 [sdl_mobileweather_tutorial_android](https://github.com/smartdevicelink/sdl_mobileweather_tutorial_android)
 [sdl_mobileweather_tutorial_ios](https://github.com/smartdevicelink/sdl_mobileweather_tutorial_ios)
