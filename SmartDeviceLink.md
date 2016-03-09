@@ -1,4 +1,4 @@
-# Welcome to the SmartDeviceLink (SDL) Open Source project.
+Welcome to the SmartDeviceLink (SDL) Open Source Project!
 
 ## Quick Start
 To quickly find the documentation you are looking for please select one of these options:
