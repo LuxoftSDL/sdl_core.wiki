@@ -6,6 +6,7 @@ To quickly find the documentation you are looking for please select one of these
   * [I want to implement SDL in my Infotainment System](#OEM)
   * [I want to add SDL to my App](#AppDev)
   * [I want to use an SDL enabled App in my Car](#AppUser)
+
 ___
 <a name="OEM"></a>
 ## Embedding SmartDeviceLink on your hardware
