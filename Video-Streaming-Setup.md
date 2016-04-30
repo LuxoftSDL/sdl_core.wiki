@@ -24,10 +24,10 @@ Clone the SDL Core [repository](https://github.com/smartdevicelink/sdl_core)
 git clone https://github.com/smartdevicelink/sdl_core.git
 ```
 
-CD into sdl_core/ and checkout the branch, [release/4.0.0](https://github.com/smartdevicelink/sdl_core/tree/release/4.0.0)
+CD into sdl_core/ and checkout the branch, [master](https://github.com/smartdevicelink/sdl_core/tree/master)
 
 ```
-git checkout -b release/4.0.0 origin/release/4.0.0
+git checkout -b master origin/master
 ```
 ##Clone the SDL HMI Repository
 
