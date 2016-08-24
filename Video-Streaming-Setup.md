@@ -62,7 +62,7 @@ Copy keys from bin/ to src/appMain
 
 ```
 cp bin/myKey.pem src/appMain
-cp bin myCert.pem src/appMain
+cp bin/myCert.pem src/appMain
 ```
 ##Pipe Stream Setup
 Note: The default video streaming configuration streams video to an HTML5 Player in the web HMI via web sockets. To use the default streaming configurations, skip this section and jump to the "Start SDL Core" section below.
