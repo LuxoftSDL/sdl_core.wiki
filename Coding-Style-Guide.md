@@ -18,7 +18,9 @@ Generally we use [Google Coding Style](https://google.github.io/styleguide/cppgu
 
 - *Output parameters must be passed by reference. F.e.*
 
-```void Foo(const string& in, string& out);```
+```c++
+void Foo(const string& in, string& out);
+```
 
 5) Templates
 
