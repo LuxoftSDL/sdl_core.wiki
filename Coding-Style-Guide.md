@@ -29,5 +29,5 @@ Generally we use [Google Coding Style](https://google.github.io/styleguide/cppgu
 - *The names of variables and data members are all lowercase, with underscores between words. Data members of classes AND structs additionally have trailing underscores. For instance: a_local_variable, a_struct_data_member_, a_class_data_member_.*
 
 - *Enumerators (for both scoped and unscoped enums) should be named either like constants : `kEnumName`*
-- *Functions parameters must be named according the following rule:*
-- *__Output__ parameters must have `out_`prefix in their names;* 
+- *Functions __output__ parameters must have `out_`prefix in their names;*
+
