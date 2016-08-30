@@ -16,7 +16,7 @@ Generally we use [Google Coding Style](https://google.github.io/styleguide/cppgu
 
 4) [Reference Arguments](https://google.github.io/styleguide/cppguide.html#Reference_Arguments)
 
-- *Output parameters must be passed by reference.F.e.*
+- *Output parameters must be passed by reference. F.e.*
 
 ```void Foo(const string& in, string& out);```
 
