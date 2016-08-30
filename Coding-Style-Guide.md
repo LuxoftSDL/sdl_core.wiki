@@ -30,5 +30,4 @@ Generally we use [Google Coding Style](https://google.github.io/styleguide/cppgu
 
 - *Enumerators (for both scoped and unscoped enums) should be named either like constants : `kEnumName`*
 - *Functions parameters must be named according the following rule:*
-- *__Input__ parameters must have `in_`prefix in their names;*
 - *__Output__ parameters must have `out_`prefix in their names;* 
