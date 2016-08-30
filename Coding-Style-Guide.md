@@ -8,7 +8,7 @@ Generally we use [Google Coding Style](https://google.github.io/styleguide/cppgu
 
 - *Add all `#include` explicitly.*
 
-- *Recommended to use short paths in `#include` directives like: `#include "base/logging.h"`. If necessary the longer path can be used according the following rule: The longest path to file in `#include` directive must start from component name (f.e. `#include "utils/include/utils/file_system.h"`). Path to `utils` must be specified in `CMakeList.txt` as `include_directories`).* 
+- *Recommended to use short paths in `#include` directives like: `#include "base/logging.h"`. If component has subcomponents - the longer path can be used according the following rule: The longest path to file in `#include` directive must be started start from component name (f.e. `#include "utils/threads/thread_manager.h"` or `#include "application_manager/commands/command.h"`). Path to `component` must be specified in `CMakeList.txt` as `include_directories`).* 
 
 3) [Namespaces](https://google.github.io/styleguide/cppguide.html#Namespaces)
 
