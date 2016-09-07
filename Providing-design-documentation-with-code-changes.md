@@ -139,5 +139,5 @@ Following table shows design documentation changes in terms of Core changes:
 [doxygen_man]: https://www.stack.nl/~dimitri/doxygen/manual/docblocks.html
 [sdl_core_guides]: https://github.com/smartdevicelink/sdl_core_guides
 [sdl_core_guides_pulls]: https://github.com/smartdevicelink/sdl_core_guides/pulls
-[sdd_template]: https://github.com/pestOO/sdl_core/blob/98dde1b04bd16349548201f9716c0c1f8dc21f52/docs/FORD.OpenSDL.SDD.TPL.dox
+[sdd_template]: https://github.com/smartdevicelink/sdl_core/blob/develop/docs/FORD.OpenSDL.SDD.TPL.dox
 [pr_check_list]: https://github.com/smartdevicelink/sdl_core/blob/develop/COMMITTERS.md#pull-request-checklist
