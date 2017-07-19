@@ -101,7 +101,7 @@ gst-launch-1.0 tcpclientsrc host=<Device IP Address> port=3000 ! decodebin ! vid
 ```
 gst-launch-0.10 filesrc location="audio_stream_pipe" ! audio/x-raw-int, rate=8000, channels=1, endianness=4321, width=16, depth=16, signed=true ! pulsesink
 ```
-###Make configuration changes to smartDeviceLink.ini
+### Make configuration changes to smartDeviceLink.ini
 In the build folder directory, open src/appMain/smartDeviceLink.ini in a text editor and the make the following change
 
 Under [MEDIA MANAGER] comment out the socket stream options and remove semicolon from the pipe stream options
@@ -119,7 +119,7 @@ AudioStreamConsumer = pipe
 After you start SDL Core, cd to src/appMain/storage and there should be a file named "video_stream_pipe". Use the gst-launch command that worked for your environment and set file source to the video_stream_pipe file. You should see “setting pipeline to PAUSED” and “Pipeline is PREROLLING”.
 
 
-#Start SDL Core
+# Start SDL Core
 In the build folder
 
 ```
