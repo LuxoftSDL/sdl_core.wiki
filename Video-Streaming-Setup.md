@@ -1,7 +1,7 @@
 #SDL Core Video Stream Setup
 
 ## Initial Configuration
-###Install Packages
+### Install Packages
 
 
 ```
@@ -16,7 +16,7 @@ sudo apt-get upgrade
 sudo ldconfig
 ```
 
-##Clone the SDL Core Repository
+## Clone the SDL Core Repository
 
 Clone the SDL Core [repository](https://github.com/smartdevicelink/sdl_core)
 
@@ -29,7 +29,7 @@ CD into sdl_core/ and checkout the branch, [master](https://github.com/smartdevi
 ```
 git checkout -b master origin/master
 ```
-##Clone the SDL HMI Repository
+## Clone the SDL HMI Repository
 
 Clone the Web HMI [repository](https://github.com/smartdevicelink/sdl_hmi)
 
@@ -42,7 +42,7 @@ CD into sdl_hmi/ and checkout the [Release Branch](https://github.com/smartdevic
 ```
 git checkout -b release/4.0.0 origin/release/4.0.0
 ```
-##Setup the Build Environment
+## Setup the Build Environment
 
 Create build folder outside of sdl_core/ directory
 
@@ -64,12 +64,12 @@ Copy keys from bin/ to src/appMain
 cp bin/myKey.pem src/appMain
 cp bin/myCert.pem src/appMain
 ```
-##Pipe Stream Setup
+## Pipe Stream Setup
 Note: The default video streaming configuration streams video to an HTML5 Player in the web HMI via web sockets. To use the default streaming configurations, skip this section and jump to the "Start SDL Core" section below.
 
 If you would rather use gstreamer for video playback, follow these directions to configure core to send video data via a pipe stream.
 
-###GSTREAMER Setup
+### GSTREAMER Setup
 
 First lets figure out what gstreamer command works in your environment
 
@@ -114,7 +114,7 @@ VideoStreamConsumer = pipe
 AudioStreamConsumer = pipe
 ```
 
-###Prerolling Pipeline
+### Prerolling Pipeline
 
 After you start SDL Core, cd to src/appMain/storage and there should be a file named "video_stream_pipe". Use the gst-launch command that worked for your environment and set file source to the video_stream_pipe file. You should see “setting pipeline to PAUSED” and “Pipeline is PREROLLING”.
 
@@ -131,13 +131,13 @@ NOTE: If you want to use a USB connection, you must run
 sudo ./smartDeviceLinkCore
 ```
 
-###Start the web HMI
+### Start the web HMI
 
 CD to HMI repository and run
 ```
 chromium-browser index.html
 ```
-###Start Video Stream
+### Start Video Stream
 To DO: Provide public mobile application that supports video streaming.
 
 Mobile application settings (Wifi/TCP connection):
