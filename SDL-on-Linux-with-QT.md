@@ -33,3 +33,7 @@ LD_LIBRARY_PATH=. ./smartdevicelink
 ```
 
 If dbus cannot find a machine-id then you can run `dbus-uuidgen` and copy the output to `/etc/machine-id`.
+
+NOTE:
+This QT build cannot work with latest code due to QT_HMI_API.xml is out of updated.
+
