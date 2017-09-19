@@ -1,3 +1,5 @@
+This guide has been moved to the [developer portal](https://smartdevicelink.com/en/guides/core/video-streaming-setup/).
+<!--
 # SDL Core Video Stream Setup
 
 ## Initial Configuration
@@ -165,3 +167,4 @@ Mobile application settings (USB connection):
 - On the app select "start service" to request permission to stream video.
 - The HMI will prompt you to give permission to the app to stream video. Click "Ok"
 - On the app click "Start File Streaming". Depending on your video playback configuration, the video will begin playing in the web browser, or a gstreamer window open and begin playing the video.
+-->
