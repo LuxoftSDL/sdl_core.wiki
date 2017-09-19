@@ -1,4 +1,4 @@
-#SDL Core Video Stream Setup
+# SDL Core Video Stream Setup
 
 ## Initial Configuration
 ### Install Packages
