@@ -1,3 +1,5 @@
+**DEPRECATED: The QT HMI was officially removed from SDL Core in [Release 4.5.0](https://github.com/smartdevicelink/sdl_core/releases/tag/4.5.0)**
+
 ### QT 5.1.0
 SDL uses version 5.1.0 of QT if SDL is not running on QNX (it uses 4.8.5 on QNX). To install QT 5.1.0 on 64 bit Linux follow the steps below
 
@@ -34,6 +36,4 @@ LD_LIBRARY_PATH=. ./smartdevicelink
 
 If dbus cannot find a machine-id then you can run `dbus-uuidgen` and copy the output to `/etc/machine-id`.
 
-NOTE:
-This QT build cannot work with latest code due to QT_HMI_API.xml is out of updated.
 
