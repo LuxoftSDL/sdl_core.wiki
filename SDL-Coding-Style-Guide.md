@@ -40,3 +40,11 @@ void Foo(const string& in, string& out);
     - *Enumerators (for both scoped and unscoped enums) should be named either like constants : `kEnumName`*
     - *Functions __output__ parameters must have `out_`prefix in their names;*
 
+7) Vertical Whitespaces.
+They helps visually separate out logical blocks of code.
+Add one blank line before and after any (first and last line in function should't be the blank line):
+    - *Cycles (for, while, etc.);*
+    - *Statements (if);*
+    - *Definition/initialization blocks;*
+    - *Logical block of function calls;*
+
