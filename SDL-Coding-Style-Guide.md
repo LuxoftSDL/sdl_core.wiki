@@ -42,7 +42,7 @@ void Foo(const string& in, string& out);
 
 7) Vertical Whitespaces.
 They helps visually separate out logical blocks of code.
-Add one blank line before and after any (first and last line in function should't be the blank line):
+Add one blank line before and after any (first and last line in function/cycle/statement should't be the blank line):
     - *Cycles (for, while, etc.);*
     - *Statements (if);*
     - *Definition/initialization blocks;*
