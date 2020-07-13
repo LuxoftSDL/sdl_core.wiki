@@ -1,7 +1,7 @@
 Frequently asked questions, popular problems that developer face with during working with sdl_core, sdl_hmi, sdl_atf_test_scripts:
 
 
-# Q sdl_atf test script panic   Controller has been already registere
+# sdl_atf test script panic   Controller has been already registere
 
 Output similar to : 
 ```bash
